@@ -1215,7 +1215,10 @@ async function loadAll() {
 
         allEntries.push({
           ...e,
-          id: e.id || `${e.source}-${idx}`,
+          id: String(e.id || `${e.source}-${idx}`),
+          url: safeUrl(e.url),
+          image: safeUrl(e.image),
+          trailer: safeUrl(e.trailer),
           tags: tags
         });
       }
@@ -1299,14 +1302,18 @@ function filtered() {
 // ── SEARCH HIGHLIGHT ──
 function highlightText(text, query) {
   if (!text) return '';
-  if (!query) return text;
+  if (!query) return esc(text);
   const escapedQuery = query.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
-  const regex = new RegExp(`(${escapedQuery})`, 'gi');
-  return text.replace(regex, '<mark class="highlight">$1</mark>');
+  // split() with a capture group puts the matches at odd indexes
+  return String(text).split(new RegExp(`(${escapedQuery})`, 'gi'))
+    .map((part, i) => i % 2 ? '<mark class="highlight">' + esc(part) + '</mark>' : esc(part))
+    .join('');
 }
 
 // ── RENDER ────────────────────────────────────────────────────────────────────
-function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function esc(s){ return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
+// Scraped URLs are untrusted: allow only web links (blocks javascript:, data: and the like)
+function safeUrl(u){ return /^https?:\/\//i.test(u || "") ? u : ""; }
 
 function srcBadge(src, platforms) {
   const s = (src||"").toLowerCase();
@@ -1324,7 +1331,7 @@ function srcBadge(src, platforms) {
       return '<span class="card-source-badge src-itchio">ITCH.IO (DL)</span>';
     }
   }
-  return '<span class="card-source-badge src-steamdb">' + s.toUpperCase() + '</span>';
+  return '<span class="card-source-badge src-steamdb">' + esc(s.toUpperCase()) + '</span>';
 }
 
 
@@ -1332,13 +1339,13 @@ function srcBadge(src, platforms) {
 function genrePills(genres) {
   return genres.map(g => {
     const col = GENRE_COLORS[g] || "#546e7a";
-    return '<span class="genre-pill" style="border-color:'+col+'40;color:'+col+'" onclick="event.stopPropagation(); filterGenre(\''+esc(g)+'\')">'+esc(g)+'</span>';
+    return '<span class="genre-pill" style="border-color:'+col+'40;color:'+col+'" data-value="'+esc(g)+'" onclick="event.stopPropagation(); filterGenre(this.dataset.value)">'+esc(g)+'</span>';
   }).join("");
 }
 
 function tagChips(tags) {
   return (tags || []).slice(0,8).map(t => {
-    return '<span class="tag-chip" onclick="event.stopPropagation(); searchTag(\''+esc(t)+'\')">'+highlightText(esc(t), searchQ)+'</span>';
+    return '<span class="tag-chip" data-value="'+esc(t)+'" onclick="event.stopPropagation(); searchTag(this.dataset.value)">'+highlightText(t, searchQ)+'</span>';
   }).join("");
 }
 
@@ -1356,8 +1363,8 @@ function cardHtml(e, i) {
   const descHtml = highlightText((e.description || e.desc || "").slice(0,240), searchQ);
 
   return (
-    '<div class="card" style="animation-delay:'+delay+'s" onclick="showDetails(\''+e.id+'\')">'+
-      '<div class="card-header"><div style="display:flex;gap:.35rem;align-items:center;">'+srcBadge(e.source, e.platforms)+'</div><span style="font-size:.58rem;color:var(--dim)">'+date+'</span></div>'+
+    '<div class="card" style="animation-delay:'+delay+'s" data-id="'+esc(e.id)+'" onclick="showDetails(this.dataset.id)">'+
+      '<div class="card-header"><div style="display:flex;gap:.35rem;align-items:center;">'+srcBadge(e.source, e.platforms)+'</div><span style="font-size:.58rem;color:var(--dim)">'+esc(date)+'</span></div>'+
       '<div style="position:relative;overflow:hidden;border-radius:inherit;">'+img+'</div>'+
       (genres.length?'<div class="card-genres">'+genrePills(genres)+'</div>':'')+
       '<div class="card-title">'+titleHtml+'</div>'+
@@ -1745,7 +1752,7 @@ function showDetails(id) {
       }
 
       if (embedUrl) {
-        mediaWrap.innerHTML = `<iframe class="modal-header-img" style="aspect-ratio:16/9;border:none;background:#000;" src="${embedUrl}" allowfullscreen></iframe>`;
+        mediaWrap.innerHTML = `<iframe class="modal-header-img" style="aspect-ratio:16/9;border:none;background:#000;" src="${esc(embedUrl)}" allowfullscreen></iframe>`;
       } else if (entry.trailer.includes(".m3u8") || entry.trailer.includes("hls_264_master")) {
         mediaWrap.innerHTML = `<video id="modal-video" controls class="modal-header-img" style="aspect-ratio:16/9;object-fit:contain;background:#000;"></video>`;
         const video = document.getElementById('modal-video');
@@ -1772,7 +1779,7 @@ function showDetails(id) {
           document.head.appendChild(script);
         }
       } else {
-        mediaWrap.innerHTML = `<video controls class="modal-header-img" style="aspect-ratio:16/9;object-fit:contain;background:#000;"><source src="${entry.trailer}" type="video/mp4">Your browser does not support the video tag.</video>`;
+        mediaWrap.innerHTML = `<video controls class="modal-header-img" style="aspect-ratio:16/9;object-fit:contain;background:#000;"><source src="${esc(entry.trailer)}" type="video/mp4">Your browser does not support the video tag.</video>`;
       }
     } else if (entry.image) {
       mediaWrap.innerHTML = `<img id="modal-img" class="modal-header-img" src="${esc(entry.image)}" alt="" />`;
@@ -1802,7 +1809,7 @@ function showDetails(id) {
   desc.textContent = entry.description || entry.desc || 'No description available.';
 
   tags.innerHTML = (entry.tags || []).map(t => {
-    return `<span class="tag-chip" onclick="searchTag('${t}'); closeModal();">${t}</span>`;
+    return `<span class="tag-chip" data-value="${esc(t)}" onclick="searchTag(this.dataset.value); closeModal();">${esc(t)}</span>`;
   }).join('');
 
   link.href = entry.url || '';
@@ -1837,7 +1844,7 @@ function closeModal() {
 function downloadTrailer() {
   if (!IS_ADMIN || !_currentModalEntry || !_currentModalEntry.trailer) return;
   const entry = _currentModalEntry;
-  const url = entry.trailer;
+  const url = new URL(entry.trailer).href.replace(/\$/g, '%24').replace(/`/g, '%60');
   const safeName = (entry.title || 'trailer').replace(/[^a-z0-9_\- ]/gi, '').replace(/\s+/g, '_');
 
   if (url.includes('.m3u8') || url.includes('hls_264_master')) {
