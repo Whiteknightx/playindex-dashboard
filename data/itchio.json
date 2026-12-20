@@ -1,5 +1,639 @@
 [
   {
+    "id": "https://bejjagames.itch.io/mahjong-solitaire-nine-gates",
+    "source": "itchio",
+    "title": "Mahjong Solitaire: Nine Gates [Free] [Puzzle]",
+    "description": "Mahjong solitaire with six boards and deals that can always be finished",
+    "url": "https://bejjagames.itch.io/mahjong-solitaire-nine-gates",
+    "image": "https://img.itch.zone/aW1nLzM0MDI3MzQ1LnBuZw==/315x250%23c/yTkbdc.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Wed, 16 Dec 2026 11:27:44 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:57:10Z"
+  },
+  {
+    "id": "https://banananavrgt.itch.io/pancake-taggers",
+    "source": "itchio",
+    "title": "pancake taggers [Free] [Windows] [macOS] [Linux] [Android]",
+    "description": "",
+    "url": "https://banananavrgt.itch.io/pancake-taggers",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyNjcxLnBuZw==/315x250%23c/T%2FIXd0.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:30:38 GMT",
+    "trailer": "",
+    "platforms": [
+      "windows",
+      "osx",
+      "linux",
+      "android"
+    ],
+    "indexed_at": "2026-12-20T02:57:06Z"
+  },
+  {
+    "id": "https://bejjagames.itch.io/brainblitz",
+    "source": "itchio",
+    "title": "BrainBlitz [Free] [Puzzle]",
+    "description": "Twelve questions a day, fifteen seconds each: a trivia round you can finish on a coffee break.",
+    "url": "https://bejjagames.itch.io/brainblitz",
+    "image": "https://img.itch.zone/aW1nLzM0MDQxODIxLnBuZw==/315x250%23c/7pZ%2FDX.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Wed, 16 Dec 2026 11:44:00 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:57:03Z"
+  },
+  {
+    "id": "https://1247387564.itch.io/amber-table",
+    "source": "itchio",
+    "title": "Amber Table [Free] [Windows] [macOS] [Linux] [Android]",
+    "description": "",
+    "url": "https://1247387564.itch.io/amber-table",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyNjU5LnBuZw==/315x250%23c/2%2F9cIx.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:40:15 GMT",
+    "trailer": "",
+    "platforms": [
+      "windows",
+      "osx",
+      "linux",
+      "android"
+    ],
+    "indexed_at": "2026-12-20T02:56:59Z"
+  },
+  {
+    "id": "https://bejjagames.itch.io/sweep",
+    "source": "itchio",
+    "title": "Sweep [Free] [Puzzle]",
+    "description": "Minesweeper against the clock, with a first click that can never hit a mine.",
+    "url": "https://bejjagames.itch.io/sweep",
+    "image": "https://img.itch.zone/aW1nLzM0MDAzNTEyLnBuZw==/315x250%23c/s4zA2y.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Wed, 16 Dec 2026 01:48:50 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:55Z"
+  },
+  {
+    "id": "https://rikku33.itch.io/invasion",
+    "source": "itchio",
+    "title": "Invasion [Free] [Shooter] [Windows]",
+    "description": "",
+    "url": "https://rikku33.itch.io/invasion",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxMzYzLmpwZw==/315x250%23c/rpgk4O.jpg",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:06:47 GMT",
+    "trailer": "",
+    "platforms": [
+      "windows"
+    ],
+    "indexed_at": "2026-12-20T02:56:52Z"
+  },
+  {
+    "id": "https://greenxiong.itch.io/poop-rain",
+    "source": "itchio",
+    "title": "Poop Rain — 屎到临头 [Free] [Action]",
+    "description": "Dodge falling poop, catch power-ups, and unlock 12 achievements in this fast, silly browser game.",
+    "url": "https://greenxiong.itch.io/poop-rain",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyMDc2LnBuZw==/315x250%23c/nAYEJh.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:25:58 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:49Z"
+  },
+  {
+    "id": "https://serialmilker.itch.io/rebels",
+    "source": "itchio",
+    "title": "The Rebels [Free] [Strategy] [Windows] [Linux]",
+    "description": "Turn-based colony builder about the American Revolutionary War",
+    "url": "https://serialmilker.itch.io/rebels",
+    "image": "https://img.itch.zone/aW1nLzM0MzAwNjY5LnBuZw==/315x250%23c/0HD1eo.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Thu, 17 Dec 2026 22:33:53 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:45Z"
+  },
+  {
+    "id": "https://picking.itch.io/peak-king-save-the-princess",
+    "source": "itchio",
+    "title": "Peak King: Save the Princess [Free] [Platformer] [Windows]",
+    "description": "A ragebait precision tower climber — 1500m to rescue the Princess, 8 heroes, and a heckling owl.",
+    "url": "https://picking.itch.io/peak-king-save-the-princess",
+    "image": "https://img.itch.zone/aW1nLzM0MzAwODQwLnBuZw==/315x250%23c/jbT%2BmU.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 01:56:22 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:41Z"
+  },
+  {
+    "id": "https://numer-nitin.itch.io/monster-dungeon",
+    "source": "itchio",
+    "title": "Monster Dungeon [Free] [Platformer] [Windows]",
+    "description": "",
+    "url": "https://numer-nitin.itch.io/monster-dungeon",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyNzM2LnBuZw==/315x250%23c/BqWetV.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 01:32:56 GMT",
+    "trailer": "",
+    "platforms": [
+      "windows"
+    ],
+    "indexed_at": "2026-12-20T02:56:38Z"
+  },
+  {
+    "id": "https://bkrispyy.itch.io/typeworld",
+    "source": "itchio",
+    "title": "TypeWorld — Clockwork Citadel [Free] [Educational] [Windows]",
+    "description": "Type to race on Mars, land skate tricks and stack gears sky-high with friends watching from the street.",
+    "url": "https://bkrispyy.itch.io/typeworld",
+    "image": "https://img.itch.zone/aW1nLzM0MzAwNDIyLmpwZw==/315x250%23c/6V3dzS.jpg",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 01:52:19 GMT",
+    "trailer": "",
+    "platforms": [
+      "windows"
+    ],
+    "indexed_at": "2026-12-20T02:56:34Z"
+  },
+  {
+    "id": "https://playmatchimon.itch.io/bloom-geode-adventure",
+    "source": "itchio",
+    "title": "Matchi Mon: Bloom Geode Adventure [$2.99] [Adventure] [Windows] [Linux]",
+    "description": "Explore Bloomvale, befriend Matchi Mon, and restore nine Bloom Geodes in a digital board adventure.",
+    "url": "https://playmatchimon.itch.io/bloom-geode-adventure",
+    "image": "https://img.itch.zone/aW1nLzM0Mjk5OTk3LnBuZw==/315x250%23c/UeTmWh.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 01:46:15 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:30Z"
+  },
+  {
+    "id": "https://tac0trucks.itch.io/takbong-gabi",
+    "source": "itchio",
+    "title": "Takbong Gabi [Free] [Action]",
+    "description": "A 2D Jetpack Joyride-style side-scroller through crowded dawn streets across the 9 nights of Simbang Gabi.",
+    "url": "https://tac0trucks.itch.io/takbong-gabi",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyOTY4LnBuZw==/315x250%23c/8zLMS2.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:06:39 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:27Z"
+  },
+  {
+    "id": "https://project-joa.itch.io/escape-9th-grade-basic-math",
+    "source": "itchio",
+    "title": "중3탈출-기본 수학 [Free] [Educational]",
+    "description": "",
+    "url": "https://project-joa.itch.io/escape-9th-grade-basic-math",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyOTIzLnBuZw==/315x250%23c/D0x%2BwY.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:47:02 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:23Z"
+  },
+  {
+    "id": "https://eixys.itch.io/critlab",
+    "source": "itchio",
+    "title": "CritLab [Free] [Shooter] [Android]",
+    "description": "3D ragdoll sandbox & PvP shooter (5 maps, gore, P2P multiplayer)",
+    "url": "https://eixys.itch.io/critlab",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxNjY1LmpwZw==/315x250%23c/pbRtAo.jpg",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:19:26 GMT",
+    "trailer": "",
+    "platforms": [
+      "android"
+    ],
+    "indexed_at": "2026-12-20T02:56:20Z"
+  },
+  {
+    "id": "https://wafabot.itch.io/zombie-gear-convoy",
+    "source": "itchio",
+    "title": "Zombie Gear Convoy [Free] [Strategy]",
+    "description": "Your armored rig only survives if scrap gears keep roaring — merge turret cogs vs 10 independent zombie horde tiers!",
+    "url": "https://wafabot.itch.io/zombie-gear-convoy",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyNzM0LmdpZg==/original/UGtu5N.gif",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:44:43 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:16Z"
+  },
+  {
+    "id": "https://wafabot.itch.io/nova-swarm-survivors",
+    "source": "itchio",
+    "title": "Nova Swarm Survivors [Free] [Action]",
+    "description": "Outlast 10 independent alien swarm tiers with evolving plasma weapons & auto-stage progression — 0.2 MB load, 60 FPS!",
+    "url": "https://wafabot.itch.io/nova-swarm-survivors",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyODUwLmdpZg==/original/eYKzxj.gif",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:46:17 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:12Z"
+  },
+  {
+    "id": "https://mzy1027.itch.io/hotpot-boss",
+    "source": "itchio",
+    "title": "Hotpot Boss! — 60-Table Sichuan Sauce Deckbuilder [Free] [Strategy]",
+    "description": "Boil Sichuan combos in a 3D brass nine-grid pot, reorder 20 dipping sauces for 10x multipliers across 60 tables!",
+    "url": "https://mzy1027.itch.io/hotpot-boss",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyMzA3LmpwZw==/315x250%23c/tMS60B.jpg",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:27:18 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:08Z"
+  },
+  {
+    "id": "https://bangaring.itch.io/teachersgassysupplementaryclass",
+    "source": "itchio",
+    "title": "Teacher's gassy Supplementary class [Free] [Visual Novel]",
+    "description": "",
+    "url": "https://bangaring.itch.io/teachersgassysupplementaryclass",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxMDY0LnBuZw==/315x250%23c/dnSWol.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:04:14 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:05Z"
+  },
+  {
+    "id": "https://jdfskitz.itch.io/dot",
+    "source": "itchio",
+    "title": "Dot [Free] [Platformer]",
+    "description": "Take down AI through a revolution. Gather memory, destroy them and start your journey to save the universe.",
+    "url": "https://jdfskitz.itch.io/dot",
+    "image": "https://img.itch.zone/aW1nLzM0MDA1OTc3LnBuZw==/315x250%23c/2EWxAY.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Tue, 15 Dec 2026 11:21:01 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:56:01Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/one-more-light",
+    "source": "itchio",
+    "title": "One More Light [Free] [Puzzle]",
+    "description": "Carry your lamp home through a dark village. Give some of it away.",
+    "url": "https://levanapriashvili.itch.io/one-more-light",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxNTU0LnBuZw==/315x250%23c/b%2FsrXR.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:15:15 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:57Z"
+  },
+  {
+    "id": "https://abhishek-giri.itch.io/cowboy-cave-rescue",
+    "source": "itchio",
+    "title": "Cowboy Cave Rescue [Free]",
+    "description": "Retro pixel cowboy — shoot goblins, push boxes, swing on ropes, rescue the townsfolk!",
+    "url": "https://abhishek-giri.itch.io/cowboy-cave-rescue",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyNzQxLnBuZw==/315x250%23c/OB0C9q.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:42:38 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:54Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/gravewarden",
+    "source": "itchio",
+    "title": "Gravewarden [Free] [Role Playing]",
+    "description": "You are the necromancer. Keep one candle burning for seven nights.",
+    "url": "https://levanapriashvili.itch.io/gravewarden",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxNjQzLnBuZw==/315x250%23c/%2BlbCMr.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:16:38 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:50Z"
+  },
+  {
+    "id": "https://rosawilches.itch.io/dig-buddy",
+    "source": "itchio",
+    "title": "Dig Buddy [$9.99] [Simulation]",
+    "description": "Dig, haul and upgrade an idle mine, then hold the camp through the night. Free demo in your browser.",
+    "url": "https://rosawilches.itch.io/dig-buddy",
+    "image": "https://img.itch.zone/aW1nLzM0Mjk4NDY5LmdpZg==/original/rHpRZn.gif",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sat, 19 Dec 2026 17:02:02 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:46Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/prompt-post",
+    "source": "itchio",
+    "title": "Prompt Post, a SkillNet game [Free] [Puzzle]",
+    "description": "Teach a pigeon which rules to follow when it sorts the mail.",
+    "url": "https://levanapriashvili.itch.io/prompt-post",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxNjk0LnBuZw==/315x250%23c/j86XwW.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:17:50 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:43Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/moko",
+    "source": "itchio",
+    "title": "Moko, a tiny tapping game [Free] [Educational]",
+    "description": "Tap pictures to explore simple words, sounds and activities.",
+    "url": "https://levanapriashvili.itch.io/moko",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxNzQzLnBuZw==/315x250%23c/t%2FfBSz.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:18:53 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:39Z"
+  },
+  {
+    "id": "https://bgroce123.itch.io/flow",
+    "source": "itchio",
+    "title": "Flow [Free] [Rhythm]",
+    "description": "One tap drops the block. How long can you keep a perfect streak?",
+    "url": "https://bgroce123.itch.io/flow",
+    "image": "https://img.itch.zone/aW1nLzM0MzAyNTc0LmpwZw==/315x250%23c/pIRIVV.jpg",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:38:08 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:36Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/jazz-and-snow-1",
+    "source": "itchio",
+    "title": "Jazz & Snow, chapter 1 [Free] [Educational]",
+    "description": "Train a tiny classifier to tell a cat named Snow from snow on the ground.",
+    "url": "https://levanapriashvili.itch.io/jazz-and-snow-1",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxODAzLnBuZw==/315x250%23c/gNv2Xn.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:19:55 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:33Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/night-with-new-friends",
+    "source": "itchio",
+    "title": "The Night with the New Friends (Bulgarian) [Free] [Interactive Fiction]",
+    "description": "Follow a little lantern through a story about making friends at night.",
+    "url": "https://levanapriashvili.itch.io/night-with-new-friends",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxODQzLnBuZw==/315x250%23c/r6Tn3S.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:20:53 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:29Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/cat-of-the-cubes",
+    "source": "itchio",
+    "title": "The Cat of the Cubes (Bulgarian) [Free] [Interactive Fiction]",
+    "description": "Follow a cat into a world of blocks and meet the creatures who live there.",
+    "url": "https://levanapriashvili.itch.io/cat-of-the-cubes",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxODk0LnBuZw==/315x250%23c/ZtvaQ%2F.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:21:38 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:25Z"
+  },
+  {
+    "id": "https://levanapriashvili.itch.io/star-who-lost-a-point",
+    "source": "itchio",
+    "title": "The Star Who Lost a Point [Free] [Interactive Fiction]",
+    "description": "Help a little star find its missing point on Christmas Eve.",
+    "url": "https://levanapriashvili.itch.io/star-who-lost-a-point",
+    "image": "https://img.itch.zone/aW1nLzM0MzAxOTI4LnBuZw==/315x250%23c/IgWj2u.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:22:22 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:21Z"
+  },
+  {
+    "id": "https://cgavristuff.itch.io/gorilla-phobia",
+    "source": "itchio",
+    "title": "Gorilla Phobia [Free]",
+    "description": "",
+    "url": "https://cgavristuff.itch.io/gorilla-phobia",
+    "image": "https://img.itch.zone/aW1nLzMzNzg3NDM3LnBuZw==/315x250%23c/rRqpFT.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 13 Dec 2026 03:04:30 GMT",
+    "trailer": "",
+    "platforms": [],
+    "indexed_at": "2026-12-20T02:55:18Z"
+  },
+  {
+    "id": "https://bynkz.itch.io/friends-holdem",
+    "source": "itchio",
+    "title": "Friends Hold'em [Free] [Card Game] [Windows]",
+    "description": "Sit down at a 3D table and play Texas Hold&#039;em online with your friends.",
+    "url": "https://bynkz.itch.io/friends-holdem",
+    "image": "https://img.itch.zone/aW1nLzM0MzAzMDcxLnBuZw==/315x250%23c/LCO6Ve.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:46:48 GMT",
+    "trailer": "",
+    "platforms": [
+      "windows"
+    ],
+    "indexed_at": "2026-12-20T02:55:14Z"
+  },
+  {
+    "id": "https://tianshan-muge.itch.io/tianshan-muge",
+    "source": "itchio",
+    "title": "Tianshan Muge 天山牧歌 [Free] [Simulation]",
+    "description": "3D survival on the Kazakh Tianshan grasslands: seasons, horses, eagles, family & tribe.",
+    "url": "https://tianshan-muge.itch.io/tianshan-muge",
+    "image": "https://img.itch.zone/aW1nLzM0MzAzMDU2LnBuZw==/315x250%23c/3K3xYM.png",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:46:10 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:10Z"
+  },
+  {
+    "id": "https://ieum-i.itch.io/twin-tether-rally",
+    "source": "itchio",
+    "title": "Twin Tether Rally [Free] [Racing]",
+    "description": "Two little cars, one rope. Drive together, let go on the stripes and Fling ahead!",
+    "url": "https://ieum-i.itch.io/twin-tether-rally",
+    "image": "https://img.itch.zone/aW1nLzM0MzAzMDc0LmpwZw==/315x250%23c/I9XWg1.jpg",
+    "tags": [
+      "indie"
+    ],
+    "developer": "",
+    "release_date": "Sun, 20 Dec 2026 02:49:05 GMT",
+    "trailer": "",
+    "platforms": [
+      "html"
+    ],
+    "indexed_at": "2026-12-20T02:55:06Z"
+  },
+  {
     "id": "https://kostasal.itch.io/brainrush-daily-brain-challenge",
     "source": "itchio",
     "title": "BrainRush — Daily Brain Challenge [Free] [Puzzle]",
@@ -13404,556 +14038,5 @@
       "html"
     ],
     "indexed_at": "2026-12-13T13:41:09Z"
-  },
-  {
-    "id": "https://rasya-jestrixtjk-inc.itch.io/thesuncommune",
-    "source": "itchio",
-    "title": "Noir Niege: The Sun [DEMO] [Free]",
-    "description": "",
-    "url": "https://rasya-jestrixtjk-inc.itch.io/thesuncommune",
-    "image": "https://img.itch.zone/aW1nLzMzNzc2Mzk4LmpwZw==/315x250%23c/IUwzxz.jpg",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 17:51:35 GMT",
-    "trailer": "",
-    "platforms": [],
-    "indexed_at": "2026-12-13T00:23:18Z"
-  },
-  {
-    "id": "https://1bwilliams.itch.io/achiq-drabble",
-    "source": "itchio",
-    "title": "Achiq Drabble [Free] [Interactive Fiction]",
-    "description": "Something I made while bored. Insight into our favorite half-brother&#039;s mind",
-    "url": "https://1bwilliams.itch.io/achiq-drabble",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMzczLmpwZw==/315x250%23c/blL44j.jpg",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:47:12 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:23:14Z"
-  },
-  {
-    "id": "https://shandoka.itch.io/sky-tour-64",
-    "source": "itchio",
-    "title": "Sky Tour 64: A Whiskey Throttle Game [$2.50] [Simulation] [macOS]",
-    "description": "Ride all night under a 1987 sky, from Saturn at dusk to the northern lights at the State Line.",
-    "url": "https://shandoka.itch.io/sky-tour-64",
-    "image": "https://img.itch.zone/aW1nLzMzNzc5NDUwLmpwZw==/315x250%23c/e90A0i.jpg",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:40:34 GMT",
-    "trailer": "",
-    "platforms": [
-      "osx"
-    ],
-    "indexed_at": "2026-12-13T00:23:11Z"
-  },
-  {
-    "id": "https://uls.itch.io/zombsplat",
-    "source": "itchio",
-    "title": "ZombSplat [Free] [Action]",
-    "description": "Splat zombies, protect survivors, and keep your combo alive after dark.",
-    "url": "https://uls.itch.io/zombsplat",
-    "image": "https://img.itch.zone/aW1nLzMzNzc3NTE5LnBuZw==/315x250%23c/7A7EhW.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 22:49:45 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:23:08Z"
-  },
-  {
-    "id": "https://cacotzatziki.itch.io/hay-lien",
-    "source": "itchio",
-    "title": "HAY-LIEN [Free] [Other]",
-    "description": "Be. More. Cat.",
-    "url": "https://cacotzatziki.itch.io/hay-lien",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNTg2LnBuZw==/315x250%23c/eVbq%2B5.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 22:12:18 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:23:03Z"
-  },
-  {
-    "id": "https://daitow.itch.io/1-2-players-party",
-    "source": "itchio",
-    "title": "PARTY GAME [Free]",
-    "description": "لعبة ثنائية من منظور الشخص الثالث",
-    "url": "https://daitow.itch.io/1-2-players-party",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMjY4LnBuZw==/315x250%23c/nO540E.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:59:43 GMT",
-    "trailer": "",
-    "platforms": [],
-    "indexed_at": "2026-12-13T00:23:00Z"
-  },
-  {
-    "id": "https://azvethgames.itch.io/intermedia",
-    "source": "itchio",
-    "title": "Intermedia [Free] [Strategy]",
-    "description": "Juego de cartas y estrategia. Lee la mesa y desafía a Pestilencia.",
-    "url": "https://azvethgames.itch.io/intermedia",
-    "image": "https://img.itch.zone/aW1nLzMzNzI1OTkzLnBuZw==/315x250%23c/EL7d4C.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 04:26:31 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:57Z"
-  },
-  {
-    "id": "https://wwwpurna.itch.io/breach",
-    "source": "itchio",
-    "title": "BREACH [Free]",
-    "description": "",
-    "url": "https://wwwpurna.itch.io/breach",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNjIyLnBuZw==/315x250%23c/a7cwgU.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sun, 13 Dec 2026 00:01:54 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:52Z"
-  },
-  {
-    "id": "https://oiiuy.itch.io/rob-rain",
-    "source": "itchio",
-    "title": "Rob Rain — لعبة سرقة ومطاردة شرطة [Free]",
-    "description": "",
-    "url": "https://oiiuy.itch.io/rob-rain",
-    "image": "https://img.itch.zone/aW1nLzMzNzc5ODg5LnBuZw==/315x250%23c/B%2F67zY.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:49:07 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:45Z"
-  },
-  {
-    "id": "https://oddbitgames.itch.io/loop-comet",
-    "source": "itchio",
-    "title": "올가미 혜성 · Loop Comet [Free] [Action]",
-    "description": "꼬리로 감싸서 펑! 혜성 꼬리로 고리를 그려 별 괴물을 잡는 4분 아케이드",
-    "url": "https://oddbitgames.itch.io/loop-comet",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMjQyLnBuZw==/315x250%23c/ejAZG6.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:55:22 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:40Z"
-  },
-  {
-    "id": "https://borealise.itch.io/borealise",
-    "source": "itchio",
-    "title": "Borealise [Free] [Other] [Windows] [Linux] [Android]",
-    "description": "A social platform in pixel-art worlds: meet people, talk in voice, go to events and share music at the DJ booth.",
-    "url": "https://borealise.itch.io/borealise",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNDcxLnBuZw==/315x250%23c/R6PFjX.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:48:32 GMT",
-    "trailer": "",
-    "platforms": [
-      "windows",
-      "linux",
-      "android"
-    ],
-    "indexed_at": "2026-12-13T00:22:32Z"
-  },
-  {
-    "id": "https://lockcong.itch.io/undead-survivors",
-    "source": "itchio",
-    "title": "Undead Survivors [Free] [Shooter] [Windows]",
-    "description": "",
-    "url": "https://lockcong.itch.io/undead-survivors",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMTk4LnBuZw==/315x250%23c/w19syo.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:57:21 GMT",
-    "trailer": "",
-    "platforms": [
-      "windows"
-    ],
-    "indexed_at": "2026-12-13T00:22:28Z"
-  },
-  {
-    "id": "https://thiagoelcreeper654.itch.io/las-calaveras-del-phonk-adrity35",
-    "source": "itchio",
-    "title": "Las Calaveras Del Phonk! Numberslop Meme Adrity35 [Free] [Windows]",
-    "description": "",
-    "url": "https://thiagoelcreeper654.itch.io/las-calaveras-del-phonk-adrity35",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMDQwLnBuZw==/315x250%23c/fpXcZo.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:55:05 GMT",
-    "trailer": "",
-    "platforms": [
-      "windows"
-    ],
-    "indexed_at": "2026-12-13T00:22:25Z"
-  },
-  {
-    "id": "https://jacob-likescheerios.itch.io/a-handful-of-pong",
-    "source": "itchio",
-    "title": "A HANDFUL OF PONG [Free] [Action] [Windows]",
-    "description": "a fast-paced pong rougelike",
-    "url": "https://jacob-likescheerios.itch.io/a-handful-of-pong",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMDU3LnBuZw==/315x250%23c/Y%2B2KMk.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:54:31 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:21Z"
-  },
-  {
-    "id": "https://brainplayground.itch.io/brain-playground-06-arrow-escape",
-    "source": "itchio",
-    "title": "Brain Playground 06: Arrow Escape [Free] [Puzzle]",
-    "description": "Escape the maze of arrows! Challenge your brain across 100 increasingly difficult levels.",
-    "url": "https://brainplayground.itch.io/brain-playground-06-arrow-escape",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMjA4LnBuZw==/315x250%23c/enhwq5.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:57:07 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:17Z"
-  },
-  {
-    "id": "https://thomazxavier.itch.io/alagolendas",
-    "source": "itchio",
-    "title": "AlagoLendas [Free] [Rhythm]",
-    "description": "",
-    "url": "https://thomazxavier.itch.io/alagolendas",
-    "image": "https://img.itch.zone/aW1nLzMzNzc3NzczLnBuZw==/315x250%23c/WmJ6M6.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:06:45 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:14Z"
-  },
-  {
-    "id": "https://cossasegone-dot.itch.io/bola-fora",
-    "source": "itchio",
-    "title": "Bola Fora [Free] [Puzzle]",
-    "description": "",
-    "url": "https://cossasegone-dot.itch.io/bola-fora",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNDI3LnBuZw==/315x250%23c/1woQfz.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Thu, 10 Dec 2026 01:39:02 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:10Z"
-  },
-  {
-    "id": "https://ghosted-games.itch.io/chain-lightning",
-    "source": "itchio",
-    "title": "Chain Lightning [Free] [Strategy]",
-    "description": "Chain the storm. Break the sky.",
-    "url": "https://ghosted-games.itch.io/chain-lightning",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNzk1LnBuZw==/315x250%23c/ab8OEG.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 17:18:56 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:06Z"
-  },
-  {
-    "id": "https://cavernlightgames.itch.io/crystal-caverns",
-    "source": "itchio",
-    "title": "Crystal Caverns [Free] [Platformer]",
-    "description": "One thumb, three caves, 24 jumps. Can you reach the summit without a single fall?",
-    "url": "https://cavernlightgames.itch.io/crystal-caverns",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNTIyLnBuZw==/315x250%23c/9LKMdm.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sun, 13 Dec 2026 00:05:21 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:22:03Z"
-  },
-  {
-    "id": "https://natascha2.itch.io/hugem",
-    "source": "itchio",
-    "title": "HUG'EM! [Free] [Visual Novel] [Windows] [macOS]",
-    "description": "You don&#039;t want to but you have to.",
-    "url": "https://natascha2.itch.io/hugem",
-    "image": "https://img.itch.zone/aW1nLzMzNzc5MjgxLnBuZw==/315x250%23c/Rp8DGz.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 19:12:38 GMT",
-    "trailer": "",
-    "platforms": [
-      "windows",
-      "osx"
-    ],
-    "indexed_at": "2026-12-13T00:21:59Z"
-  },
-  {
-    "id": "https://fernandezche-1.itch.io/underkingdom",
-    "source": "itchio",
-    "title": "UnderKingdom [Free] [Platformer]",
-    "description": "",
-    "url": "https://fernandezche-1.itch.io/underkingdom",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMzAwLnBuZw==/315x250%23c/2p9LS4.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:40:51 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:21:55Z"
-  },
-  {
-    "id": "https://playd0t.itch.io/wagger",
-    "source": "itchio",
-    "title": "WAGGER [Free] [Action]",
-    "description": "No weapons. Run, hide and go down. The rest you will see.",
-    "url": "https://playd0t.itch.io/wagger",
-    "image": "https://img.itch.zone/aW1nLzMzNzc4MjEwLnBuZw==/315x250%23c/dGfOMM.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 21:40:17 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:21:50Z"
-  },
-  {
-    "id": "https://aliseloki777.itch.io/devilswork",
-    "source": "itchio",
-    "title": "DevilsWork [Free] [Action]",
-    "description": "Hell has a staffing problem. Catch runaway sinners and collect their souls in a fast-paced 3D arcade game.",
-    "url": "https://aliseloki777.itch.io/devilswork",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNDYxLnBuZw==/315x250%23c/lVjwxu.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:03:05 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:21:46Z"
-  },
-  {
-    "id": "https://flunky-retro.itch.io/nosferatu-the-vampyre-128k-mod",
-    "source": "itchio",
-    "title": "Nosferatu The Vampyre - 128K MOD [Free] [Adventure]",
-    "description": "Nosferatu (1986) for 128K: gothic font, AY music and a map.",
-    "url": "https://flunky-retro.itch.io/nosferatu-the-vampyre-128k-mod",
-    "image": "https://img.itch.zone/aW1nLzMzNzc5Mzg5LnBuZw==/315x250%23c/DIoGs0.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:27:39 GMT",
-    "trailer": "",
-    "platforms": [],
-    "indexed_at": "2026-12-13T00:21:42Z"
-  },
-  {
-    "id": "https://nomolabs.itch.io/missile-dodge",
-    "source": "itchio",
-    "title": "Missile Dodge [Free] [Action] [Windows]",
-    "description": "Outsmart homing missiles, master your flying skills, and survive the ultimate aerial chase!",
-    "url": "https://nomolabs.itch.io/missile-dodge",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMzcwLnBuZw==/315x250%23c/QdR6r6.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:58:44 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:21:37Z"
-  },
-  {
-    "id": "https://develo91.itch.io/ghosty-cafe",
-    "source": "itchio",
-    "title": "Ghosty Café – Magical Drink Rush [$2.99] [Simulation]",
-    "description": "Serve magical drinks to adorable spooky customers in a charming, cozy café filled with supernatural fun!",
-    "url": "https://develo91.itch.io/ghosty-cafe",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwNjI0LnBuZw==/315x250%23c/TFK2%2FJ.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:16:18 GMT",
-    "trailer": "",
-    "platforms": [],
-    "indexed_at": "2026-12-13T00:21:33Z"
-  },
-  {
-    "id": "https://uzicrack.itch.io/holyspeedrun",
-    "source": "itchio",
-    "title": "Holy Speedrun! [Free] [Action] [Windows]",
-    "description": "Deberás entrar a una mansión y recolectar la mayor cantidad de objetos de valor antes de que acabe el tiempo.",
-    "url": "https://uzicrack.itch.io/holyspeedrun",
-    "image": "https://img.itch.zone/aW1nLzMzNzUyNTMwLnBuZw==/315x250%23c/M8ADxJ.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 02:19:29 GMT",
-    "trailer": "",
-    "platforms": [
-      "windows"
-    ],
-    "indexed_at": "2026-12-13T00:21:25Z"
-  },
-  {
-    "id": "https://laughinglizard.itch.io/adventure-day",
-    "source": "itchio",
-    "title": "Adventure Day [Free] [Adventure]",
-    "description": "\"whimsical creative fun with real voice acting for NPCs\"",
-    "url": "https://laughinglizard.itch.io/adventure-day",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMDM1LnBuZw==/315x250%23c/nOW0yt.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:59:36 GMT",
-    "trailer": "",
-    "platforms": [],
-    "indexed_at": "2026-12-13T00:21:11Z"
-  },
-  {
-    "id": "https://guerratotaldavi.itch.io/guerra-total",
-    "source": "itchio",
-    "title": "Guerra Total [Free] [Shooter] [Android]",
-    "description": "Batalha 32x32 na terra, no céu e no mar! Tanques, caças, navios e online com amigos pelo código da sala.",
-    "url": "https://guerratotaldavi.itch.io/guerra-total",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwMzMyLnBuZw==/315x250%23c/UR6ND1.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 23:59:45 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:21:03Z"
-  },
-  {
-    "id": "https://warfools.itch.io/hoops-working-title",
-    "source": "itchio",
-    "title": "Hoops: working title [Free] [Sports]",
-    "description": "",
-    "url": "https://warfools.itch.io/hoops-working-title",
-    "image": "https://img.itch.zone/aW1nLzMzNzgwODA2LnBuZw==/315x250%23c/MJ9Qm5.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 21:21:07 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:20:58Z"
-  },
-  {
-    "id": "https://raddish297.itch.io/blustering-broncos",
-    "source": "itchio",
-    "title": "Blustering Broncos [Free] [Racing] [Windows]",
-    "description": "A Fast Paced Horse Poking Race",
-    "url": "https://raddish297.itch.io/blustering-broncos",
-    "image": "https://img.itch.zone/aW1nLzMzNzczNTYxLnBuZw==/315x250%23c/tIa37%2B.png",
-    "tags": [
-      "indie"
-    ],
-    "developer": "",
-    "release_date": "Sat, 12 Dec 2026 21:45:58 GMT",
-    "trailer": "",
-    "platforms": [
-      "html"
-    ],
-    "indexed_at": "2026-12-13T00:20:51Z"
   }
 ]
